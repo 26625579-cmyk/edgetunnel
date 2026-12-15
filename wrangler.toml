@@ -9,3 +9,7 @@ id = "2ad174e51c1544cdbdb19edd360b9a87"
 
 [observability]
 enabled = true
+
+[observability.logs]
+enabled = true
+invocation_logs = true
