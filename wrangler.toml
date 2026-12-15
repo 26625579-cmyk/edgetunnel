@@ -6,3 +6,4 @@ keep_vars = true
 [[kv_namespaces]]
 binding = "KV"
 id = "2ad174e51c1544cdbdb19edd360b9a87"
+# deploy hyx333
